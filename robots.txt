@@ -1,3 +1,3 @@
 User-agent: *
 Disallow:
-Sitemap: https://pure-air-jazan.pages.dev/sitemap.xml
+Sitemap: https://pureair-conditioner-services.vercel.app/sitemap.xml
